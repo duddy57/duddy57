@@ -4,7 +4,7 @@
   <img alt="Alexsandro Silva Costa. Software Engineering and DevOps." src="assets/banner-dark.png" width="100%">
 </picture>
 
-<p align="right"><sub><b>English</b> &nbsp;·&nbsp; <a href="https://github.com/duddy57/duddy57/blob/main/README.pt-BR.md">Português</a></sub></p>
+<p align="right"><sub><b>English</b> &nbsp;·&nbsp; <a href="https://github.com/duddy57/duddy57/blob/main/README.pt-br.md">Português</a></sub></p>
 
 Software development student at **Fatec Mauá**, focused on **DevOps Engineering**, **SRE**, and **back-end development**.
 
